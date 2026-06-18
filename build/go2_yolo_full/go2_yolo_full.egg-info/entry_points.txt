@@ -1,0 +1,5 @@
+[console_scripts]
+go2_commander = go2_yolo_full.go2_commander:main
+image_server = go2_yolo_full.image_server:main
+yolo_detector = go2_yolo_full.yolo_detector:main
+

@@ -1,0 +1,34 @@
+running egg_info
+creating ../../build/go2_yolo_full/go2_yolo_full.egg-info
+writing ../../build/go2_yolo_full/go2_yolo_full.egg-info/PKG-INFO
+writing dependency_links to ../../build/go2_yolo_full/go2_yolo_full.egg-info/dependency_links.txt
+writing entry points to ../../build/go2_yolo_full/go2_yolo_full.egg-info/entry_points.txt
+writing requirements to ../../build/go2_yolo_full/go2_yolo_full.egg-info/requires.txt
+writing top-level names to ../../build/go2_yolo_full/go2_yolo_full.egg-info/top_level.txt
+writing manifest file '../../build/go2_yolo_full/go2_yolo_full.egg-info/SOURCES.txt'
+reading manifest file '../../build/go2_yolo_full/go2_yolo_full.egg-info/SOURCES.txt'
+writing manifest file '../../build/go2_yolo_full/go2_yolo_full.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/mohamed/ros2_ws/build/go2_yolo_full/build
+creating /home/mohamed/ros2_ws/build/go2_yolo_full/build/lib
+creating /home/mohamed/ros2_ws/build/go2_yolo_full/build/lib/go2_yolo_full
+copying go2_yolo_full/__init__.py -> /home/mohamed/ros2_ws/build/go2_yolo_full/build/lib/go2_yolo_full
+running install
+running install_lib
+creating /home/mohamed/ros2_ws/install/go2_yolo_full/lib/python3.10/site-packages/go2_yolo_full
+copying /home/mohamed/ros2_ws/build/go2_yolo_full/build/lib/go2_yolo_full/__init__.py -> /home/mohamed/ros2_ws/install/go2_yolo_full/lib/python3.10/site-packages/go2_yolo_full
+byte-compiling /home/mohamed/ros2_ws/install/go2_yolo_full/lib/python3.10/site-packages/go2_yolo_full/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/mohamed/ros2_ws/install/go2_yolo_full/share/ament_index
+creating /home/mohamed/ros2_ws/install/go2_yolo_full/share/ament_index/resource_index
+creating /home/mohamed/ros2_ws/install/go2_yolo_full/share/ament_index/resource_index/packages
+copying resource/go2_yolo_full -> /home/mohamed/ros2_ws/install/go2_yolo_full/share/ament_index/resource_index/packages
+copying package.xml -> /home/mohamed/ros2_ws/install/go2_yolo_full/share/go2_yolo_full
+running install_egg_info
+Copying ../../build/go2_yolo_full/go2_yolo_full.egg-info to /home/mohamed/ros2_ws/install/go2_yolo_full/lib/python3.10/site-packages/go2_yolo_full-0.0.0-py3.10.egg-info
+running install_scripts
+Installing go2_commander script to /home/mohamed/ros2_ws/install/go2_yolo_full/lib/go2_yolo_full
+Installing image_server script to /home/mohamed/ros2_ws/install/go2_yolo_full/lib/go2_yolo_full
+Installing yolo_detector script to /home/mohamed/ros2_ws/install/go2_yolo_full/lib/go2_yolo_full
+writing list of installed files to '/home/mohamed/ros2_ws/build/go2_yolo_full/install.log'

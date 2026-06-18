@@ -1,0 +1,23 @@
+[0.297s] Invoking command in '/home/mohamed/ros2_ws/src/go2_yolo_full': PYTHONPATH=/home/mohamed/ros2_ws/build/go2_yolo_full/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mohamed/ros2_ws/install/go2_yolo_full/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/go2_yolo_full build --build-base /home/mohamed/ros2_ws/build/go2_yolo_full/build install --record /home/mohamed/ros2_ws/build/go2_yolo_full/install.log --single-version-externally-managed install_data
+[0.412s] running egg_info
+[0.413s] writing ../../build/go2_yolo_full/go2_yolo_full.egg-info/PKG-INFO
+[0.413s] writing dependency_links to ../../build/go2_yolo_full/go2_yolo_full.egg-info/dependency_links.txt
+[0.413s] writing entry points to ../../build/go2_yolo_full/go2_yolo_full.egg-info/entry_points.txt
+[0.413s] writing requirements to ../../build/go2_yolo_full/go2_yolo_full.egg-info/requires.txt
+[0.413s] writing top-level names to ../../build/go2_yolo_full/go2_yolo_full.egg-info/top_level.txt
+[0.414s] reading manifest file '../../build/go2_yolo_full/go2_yolo_full.egg-info/SOURCES.txt'
+[0.414s] writing manifest file '../../build/go2_yolo_full/go2_yolo_full.egg-info/SOURCES.txt'
+[0.414s] running build
+[0.414s] running build_py
+[0.414s] running install
+[0.414s] running install_lib
+[0.415s] running install_data
+[0.415s] running install_egg_info
+[0.416s] removing '/home/mohamed/ros2_ws/install/go2_yolo_full/lib/python3.10/site-packages/go2_yolo_full-0.0.0-py3.10.egg-info' (and everything under it)
+[0.417s] Copying ../../build/go2_yolo_full/go2_yolo_full.egg-info to /home/mohamed/ros2_ws/install/go2_yolo_full/lib/python3.10/site-packages/go2_yolo_full-0.0.0-py3.10.egg-info
+[0.417s] running install_scripts
+[0.428s] Installing go2_commander script to /home/mohamed/ros2_ws/install/go2_yolo_full/lib/go2_yolo_full
+[0.428s] Installing image_server script to /home/mohamed/ros2_ws/install/go2_yolo_full/lib/go2_yolo_full
+[0.428s] Installing yolo_detector script to /home/mohamed/ros2_ws/install/go2_yolo_full/lib/go2_yolo_full
+[0.428s] writing list of installed files to '/home/mohamed/ros2_ws/build/go2_yolo_full/install.log'
+[0.440s] Invoked command in '/home/mohamed/ros2_ws/src/go2_yolo_full' returned '0': PYTHONPATH=/home/mohamed/ros2_ws/build/go2_yolo_full/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mohamed/ros2_ws/install/go2_yolo_full/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/go2_yolo_full build --build-base /home/mohamed/ros2_ws/build/go2_yolo_full/build install --record /home/mohamed/ros2_ws/build/go2_yolo_full/install.log --single-version-externally-managed install_data
